@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import {
   CONSONANTS,
   CURRICULUM,
@@ -38,9 +38,20 @@ function pickOptions(correct: Letter, pool: Letter[]): Letter[] {
   return shuffle([correct, ...others]);
 }
 
-export default function Quiz() {
-  const { section: raw } = useParams();
-  const section = (raw ?? "vowels") as Section;
+const SECTIONS: readonly Section[] = ["vowels", "consonants", "uyirmei"];
+
+function isSection(value: string | undefined): value is Section {
+  return SECTIONS.includes(value as Section);
+}
+
+export default function QuizRoute() {
+  const { section } = useParams();
+  if (!isSection(section)) return <Navigate to="/" replace />;
+  // key remounts on section change so per-section state starts fresh
+  return <Quiz key={section} section={section} />;
+}
+
+function Quiz({ section }: { section: Section }) {
   const meta = CURRICULUM.find((c) => c.slug === section) ?? CURRICULUM[0];
   const pool = poolFor(section);
   const total = Math.min(QUESTION_COUNTS[section], pool.length);

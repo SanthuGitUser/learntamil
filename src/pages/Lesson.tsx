@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import LetterCard from "../components/LetterCard";
 import LetterWriterPanel from "../components/LetterWriterPanel";
 import {
@@ -20,9 +20,20 @@ function getLetters(section: Section): Letter[] {
   return UYIRMEI;
 }
 
-export default function Lesson() {
-  const { section: raw } = useParams();
-  const section = (raw ?? "vowels") as Section;
+const SECTIONS: readonly Section[] = ["vowels", "consonants", "uyirmei"];
+
+function isSection(value: string | undefined): value is Section {
+  return SECTIONS.includes(value as Section);
+}
+
+export default function LessonRoute() {
+  const { section } = useParams();
+  if (!isSection(section)) return <Navigate to="/" replace />;
+  // key remounts on section change so per-section state starts fresh
+  return <Lesson key={section} section={section} />;
+}
+
+function Lesson({ section }: { section: Section }) {
   const meta = CURRICULUM.find((c) => c.slug === section) ?? CURRICULUM[0];
   const letters = getLetters(section);
   const [progress, setProgress] = useState(loadProgress);

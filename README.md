@@ -1,6 +1,6 @@
 # Learn Tamil Script
 
-A progressive web app to learn Tamil writing: **12 vowels** (உயிரெழுத்து), **18 consonants** (மெய்யெழுத்து), and **216 combined letters** (உயிர்மெய்).
+A web app to learn Tamil writing: **12 vowels** (உயிரெழுத்து), **18 consonants** (மெய்யெழுத்து), and **216 combined letters** (உயிர்மெய்).
 
 ## Run locally
 

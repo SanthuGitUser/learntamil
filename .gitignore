@@ -4,3 +4,6 @@ dist
 
 # Large downloaded CC images for chart words (regenerate with npm run fetch-word-illustrations)
 public/word-illustrations/
+
+# Source books/PDFs are not redistributed
+*.pdf
