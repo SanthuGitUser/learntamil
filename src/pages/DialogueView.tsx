@@ -18,7 +18,7 @@ export default function DialogueView() {
         <Link to="/dialogues" className={styles.back}>
           ← All dialogues
         </Link>
-        <h1 className="tamil">{dialogue.titleTamil}</h1>
+        <h1 lang="ta" className="tamil">{dialogue.titleTamil}</h1>
         <p className={styles.sub}>{dialogue.titleEnglish}</p>
         <p>{dialogue.description}</p>
       </header>

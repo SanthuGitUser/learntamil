@@ -19,7 +19,7 @@ export default function PhraseDeckPage() {
           <Link to="/phrases" className={styles.back}>
             ← All phrase sets
           </Link>
-          <h1 className="tamil">{deck.titleTamil}</h1>
+          <h1 lang="ta" className="tamil">{deck.titleTamil}</h1>
           <p>{deck.description}</p>
         </div>
         <Link to={`/phrases/${deck.id}/quiz`} className={styles.quizLink}>

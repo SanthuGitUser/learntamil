@@ -15,7 +15,7 @@ export default function Layout() {
     <div className={styles.shell}>
       <header className={styles.header}>
         <NavLink to="/" className={styles.brand}>
-          <span className={`${styles.logo} tamil`}>த</span>
+          <span lang="ta" className={`${styles.logo} tamil`}>த</span>
           <span>
             Learn Tamil
             <small>Script from basics to mastery</small>

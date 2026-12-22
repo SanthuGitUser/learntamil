@@ -20,7 +20,7 @@ export default function DialogueLineCard({ line, studied, onStudy }: Props) {
       aria-label={`${line.speaker}: ${line.english}`}
     >
       <span className={styles.speaker}>{line.speaker}</span>
-      <span className={`${styles.tamil} tamil`}>{line.tamil}</span>
+      <span lang="ta" className={`${styles.tamil} tamil`}>{line.tamil}</span>
       <span className={styles.roman}>{line.roman}</span>
       <span className={styles.english}>{line.english}</span>
       {studied && <span className={styles.check} aria-hidden>✓</span>}

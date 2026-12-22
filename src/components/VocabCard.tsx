@@ -21,7 +21,7 @@ export default function VocabCard({ item, studied, onStudy, variant = "word" }: 
       }}
       aria-label={`${item.tamil}, ${item.english}`}
     >
-      <span className={`${styles.glyph} tamil`}>{item.tamil}</span>
+      <span lang="ta" className={`${styles.glyph} tamil`}>{item.tamil}</span>
       <span className={styles.roman}>{item.roman}</span>
       <span className={styles.exampleEn}>{item.english}</span>
       {studied && <span className={styles.check} aria-hidden>✓</span>}

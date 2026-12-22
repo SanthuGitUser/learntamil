@@ -12,7 +12,7 @@ export default function Dialogues() {
         </Link>
         <p className={styles.eyebrow}>Conversation</p>
         <h1>
-          <span className={`tamil ${styles.heroTamil}`}>உரையாடல்</span>
+          <span lang="ta" className={`tamil ${styles.heroTamil}`}>உரையாடல்</span>
         </h1>
         <p className={styles.lead}>
           Short spoken Tamil dialogues. Tap each line to hear it — practice in order.
@@ -31,7 +31,7 @@ export default function Dialogues() {
                   {index + 1}
                 </span>
                 <div className={styles.body}>
-                  <h3 className={`tamil ${styles.titleTamil}`}>{dlg.titleTamil}</h3>
+                  <h3 lang="ta" className={`tamil ${styles.titleTamil}`}>{dlg.titleTamil}</h3>
                   <p className={styles.sub}>{dlg.titleEnglish}</p>
                   <p className={styles.snippet}>{dlg.description}</p>
                   <p className={styles.snippet}>

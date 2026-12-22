@@ -13,7 +13,7 @@ export default function Pronunciation() {
         </Link>
         <p className={styles.eyebrow}>With the script</p>
         <h1>
-          <span className={`tamil ${styles.heroTamil}`}>ஒலிப்பு</span>
+          <span lang="ta" className={`tamil ${styles.heroTamil}`}>ஒலிப்பு</span>
         </h1>
         <p className={styles.lead}>
           Listen while you learn letters. These patterns show up in everyday spoken Tamil.
@@ -28,7 +28,7 @@ export default function Pronunciation() {
             <ul className={tipStyles.examples}>
               {tip.examples.map((ex) => (
                 <li key={ex.tamil}>
-                  <span className="tamil">{ex.tamil}</span>
+                  <span lang="ta" className="tamil">{ex.tamil}</span>
                   <span className={tipStyles.meta}>
                     {ex.roman} — {ex.english}
                   </span>

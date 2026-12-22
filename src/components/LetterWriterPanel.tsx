@@ -30,10 +30,10 @@ export default function LetterWriterPanel({ letter }: Props) {
   return (
     <aside className={styles.panel} aria-label="Write guide" aria-live="polite">
       <p className={styles.label}>Write</p>
-      <p className={`${styles.glyphRef} tamil`}>{letter.glyph}</p>
+      <p lang="ta" className={`${styles.glyphRef} tamil`}>{letter.glyph}</p>
       {letter.exampleWord && (
         <p className={styles.meta}>
-          <span className="tamil">{letter.exampleWord}</span>
+          <span lang="ta" className="tamil">{letter.exampleWord}</span>
           {letter.exampleEnglish && <> · {letter.exampleEnglish}</>}
         </p>
       )}

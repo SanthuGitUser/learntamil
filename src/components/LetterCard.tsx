@@ -25,12 +25,12 @@ export default function LetterCard({ letter, studied, compact, selected, onStudy
       }}
       aria-label={`${letter.glyph}, ${letter.roman}${hasExample ? `, ${letter.exampleEnglish}` : ""}`}
     >
-      <span className={`${styles.glyph} tamil`}>{letter.glyph}</span>
+      <span lang="ta" className={`${styles.glyph} tamil`}>{letter.glyph}</span>
       {!compact && (
         <>
           <span className={styles.roman}>{letter.roman}</span>
           {letter.exampleWord && (
-            <span className={`${styles.example} tamil`}>{letter.exampleWord}</span>
+            <span lang="ta" className={`${styles.example} tamil`}>{letter.exampleWord}</span>
           )}
           {letter.exampleEnglish && (
             <span className={styles.exampleEn}>{letter.exampleEnglish}</span>

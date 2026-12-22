@@ -19,7 +19,7 @@ export default function Home() {
         <p className={styles.eyebrow}>Basic → Advanced</p>
         <h1>
           Learn to read & write
-          <span className={`tamil ${styles.heroTamil}`}> தமிழ்</span>
+          <span lang="ta" className={`tamil ${styles.heroTamil}`}> தமிழ்</span>
         </h1>
         <p className={styles.lead}>
           Start with 12 vowels, master 18 consonants, then work through all 216 உயிர்மெய்
@@ -48,7 +48,7 @@ export default function Home() {
               <article key={step.slug} className={styles.step}>
                 <span className={styles.stepNum}>{i + 1}</span>
                 <div className={styles.stepBody}>
-                  <h3 className="tamil">{step.title}</h3>
+                  <h3 lang="ta" className="tamil">{step.title}</h3>
                   <p className={styles.sub}>{step.subtitle}</p>
                   <p>{step.description}</p>
                   <div className={styles.progressBar} aria-hidden>
@@ -89,7 +89,7 @@ export default function Home() {
       </section>
 
       <section className={styles.grammarPromo}>
-        <h2 className="tamil">உரையாடல்</h2>
+        <h2 lang="ta" className="tamil">உரையாடல்</h2>
         <p>Phone, directions, weddings, travel, shops, dining, hospital, and more.</p>
         <Link to="/dialogues" className={styles.primary}>
           Open dialogues
@@ -97,7 +97,7 @@ export default function Home() {
       </section>
 
       <section className={styles.grammarPromo}>
-        <h2 className="tamil">வாக்கியங்கள்</h2>
+        <h2 lang="ta" className="tamil">வாக்கியங்கள்</h2>
         <p>Greetings, thanks, and introductions — tap each sentence to hear it.</p>
         <Link to="/phrases" className={styles.primary}>
           Open phrases
@@ -105,7 +105,7 @@ export default function Home() {
       </section>
 
       <section className={styles.grammarPromo}>
-        <h2 className="tamil">சொற்கள்</h2>
+        <h2 lang="ta" className="tamil">சொற்கள்</h2>
         <p>Numbers, colors, animals, places, South Indian food, home, emotions, time, and more.</p>
         <Link to="/words" className={styles.primary}>
           Open word sets
@@ -113,7 +113,7 @@ export default function Home() {
       </section>
 
       <section className={styles.grammarPromo}>
-        <h2 className="tamil">தமிழ் இலக்கணம்</h2>
+        <h2 lang="ta" className="tamil">தமிழ் இலக்கணம்</h2>
         <p>
           Nouns, colloquial vs written, verbless sentences, questions, tenses, cases, and more —
           with clickable examples.

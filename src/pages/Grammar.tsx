@@ -17,7 +17,7 @@ export default function Grammar() {
         </Link>
         <p className={styles.eyebrow}>After the script</p>
         <h1>
-          <span className={`tamil ${styles.heroTamil}`}>தமிழ் இலக்கணம்</span>
+          <span lang="ta" className={`tamil ${styles.heroTamil}`}>தமிழ் இலக்கணம்</span>
         </h1>
         <p className={styles.lead}>
           Tap examples to hear Tamil. Topics are grouped from foundation through advanced spoken
@@ -39,7 +39,7 @@ export default function Grammar() {
                     {index + 1}
                   </span>
                   <div className={styles.body}>
-                    <h3 className={`tamil ${styles.titleTamil}`}>{topic.titleTamil}</h3>
+                    <h3 lang="ta" className={`tamil ${styles.titleTamil}`}>{topic.titleTamil}</h3>
                     <p className={styles.sub}>{topic.titleEnglish}</p>
                     <p className={styles.snippet}>{topic.intro}</p>
                   </div>

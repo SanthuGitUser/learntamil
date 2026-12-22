@@ -15,7 +15,7 @@ export default function Chart() {
   return (
     <div className={styles.page}>
       <header>
-        <h1 className="tamil">உயிர்மெய் எழுத்து — 216</h1>
+        <h1 lang="ta" className="tamil">உயிர்மெய் எழுத்து — 216</h1>
         <p>
           Traditional chart: each row is one consonant; each column is a vowel. Click a letter to
           hear it and see the example word on the right.
@@ -34,7 +34,7 @@ export default function Chart() {
                 <th key={v.id} scope="col">
                   <button
                     type="button"
-                    className={`${styles.headBtn} tamil`}
+                    lang="ta" className={`${styles.headBtn} tamil`}
                     onClick={() => play(v, setActive)}
                     title={v.exampleEnglish ? `${v.exampleWord} → ${v.exampleEnglish}` : v.roman}
                   >
@@ -51,7 +51,7 @@ export default function Chart() {
                 <th scope="row" className={styles.rowHead}>
                   <button
                     type="button"
-                    className={`${styles.headBtn} tamil`}
+                    lang="ta" className={`${styles.headBtn} tamil`}
                     onClick={() => play(c, setActive)}
                     title={c.exampleEnglish ? `${c.exampleWord} → ${c.exampleEnglish}` : c.roman}
                   >
@@ -67,7 +67,7 @@ export default function Chart() {
                     <td key={cell.id}>
                       <button
                         type="button"
-                        className={`${styles.cell} tamil ${active?.id === cell.id ? styles.cellActive : ""}`}
+                        lang="ta" className={`${styles.cell} tamil ${active?.id === cell.id ? styles.cellActive : ""}`}
                         onClick={() => play(cell, setActive)}
                         title={
                           cell.exampleEnglish
@@ -88,7 +88,7 @@ export default function Chart() {
 
       <aside className={styles.detail} aria-live="polite">
         {active ? (
-          <p className={`${styles.bigLetter} tamil`}>{active.glyph}</p>
+          <p lang="ta" className={`${styles.bigLetter} tamil`}>{active.glyph}</p>
         ) : (
           <p className={styles.detailHint}>Select a letter in the table.</p>
         )}

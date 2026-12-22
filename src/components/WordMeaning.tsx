@@ -19,7 +19,7 @@ export default function WordMeaning({ letter, label = "Example word" }: Props) {
     <div className={styles.panel} aria-live="polite">
       <p className={styles.label}>{label}</p>
       <p className={styles.line}>
-        <span className={`tamil ${styles.tamil}`}>{letter.exampleWord}</span>
+        <span lang="ta" className={`tamil ${styles.tamil}`}>{letter.exampleWord}</span>
         {english && (
           <>
             <span className={styles.sep} aria-hidden>
@@ -30,7 +30,7 @@ export default function WordMeaning({ letter, label = "Example word" }: Props) {
         )}
       </p>
       <p className={styles.meta}>
-        Letter <span className="tamil">{letter.glyph}</span> · {letter.roman}
+        Letter <span lang="ta" className="tamil">{letter.glyph}</span> · {letter.roman}
       </p>
     </div>
   );

@@ -19,7 +19,7 @@ export default function VocabDeckPage() {
           <Link to="/words" className={styles.back}>
             ← All word sets
           </Link>
-          <h1 className="tamil">{deck.titleTamil}</h1>
+          <h1 lang="ta" className="tamil">{deck.titleTamil}</h1>
           <p>{deck.description}</p>
         </div>
         <Link to={`/words/${deck.id}/quiz`} className={styles.quizLink}>

@@ -12,7 +12,7 @@ export default defineConfig(({ mode }) => {
       react(),
       VitePWA({
         registerType: "autoUpdate",
-        includeAssets: ["icon.svg"],
+        includeAssets: ["icon.svg", "apple-touch-icon.png"],
         manifest: {
           name: "Learn Tamil Script",
           short_name: "Learn Tamil",
@@ -23,11 +23,16 @@ export default defineConfig(({ mode }) => {
           display: "standalone",
           background_color: "#0f1419",
           theme_color: "#0f1419",
-          icons: [{ src: "icon.svg", sizes: "any", type: "image/svg+xml", purpose: "any maskable" }],
+          icons: [
+            { src: "icon-192.png", sizes: "192x192", type: "image/png" },
+            { src: "icon-512.png", sizes: "512x512", type: "image/png" },
+            { src: "icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+            { src: "icon.svg", sizes: "any", type: "image/svg+xml" },
+          ],
         },
         workbox: {
           // App shell + fonts precached; audio and images cached as they are used.
-          globPatterns: ["**/*.{js,css,html,svg,woff2}"],
+          globPatterns: ["**/*.{js,css,html,svg,woff2}", "icon-*.png", "apple-touch-icon.png"],
           globIgnores: ["**/word-illustrations/**"],
           navigateFallback: `${base}index.html`,
           runtimeCaching: [

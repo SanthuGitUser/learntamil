@@ -58,7 +58,7 @@ function Lesson({ section }: { section: Section }) {
           <Link to="/" className={styles.back}>
             ← Home
           </Link>
-          <h1 className="tamil">{meta.title}</h1>
+          <h1 lang="ta" className="tamil">{meta.title}</h1>
           <p>{meta.description}</p>
         </div>
         <Link to={`/quiz/${section}`} className={styles.quizLink}>

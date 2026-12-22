@@ -12,7 +12,7 @@ export default function Phrases() {
         </Link>
         <p className={styles.eyebrow}>Useful Tamil</p>
         <h1>
-          <span className={`tamil ${styles.heroTamil}`}>வாக்கியங்கள்</span>
+          <span lang="ta" className={`tamil ${styles.heroTamil}`}>வாக்கியங்கள்</span>
         </h1>
         <p className={styles.lead}>
           Full sentences for greetings, thanks, and introductions. Tap to hear each phrase.
@@ -31,7 +31,7 @@ export default function Phrases() {
                   {index + 1}
                 </span>
                 <div className={styles.body}>
-                  <h3 className={`tamil ${styles.titleTamil}`}>{deck.titleTamil}</h3>
+                  <h3 lang="ta" className={`tamil ${styles.titleTamil}`}>{deck.titleTamil}</h3>
                   <p className={styles.sub}>{deck.titleEnglish}</p>
                   <p className={styles.snippet}>{deck.description}</p>
                   <p className={styles.snippet}>

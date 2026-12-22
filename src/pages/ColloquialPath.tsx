@@ -12,7 +12,7 @@ export default function ColloquialPath() {
         </Link>
         <p className={grammarStyles.eyebrow}>Spoken Tamil</p>
         <h1>
-          <span className={`tamil ${grammarStyles.heroTamil}`}>16 பாடங்கள்</span>
+          <span lang="ta" className={`tamil ${grammarStyles.heroTamil}`}>16 பாடங்கள்</span>
         </h1>
         <p className={grammarStyles.lead}>
           A conversation-first path: each unit links to dialogues, words, phrases, and grammar in
@@ -25,7 +25,7 @@ export default function ColloquialPath() {
           <li key={unit.unit} className={styles.unit}>
             <span className={styles.num}>{unit.unit}</span>
             <div className={styles.body}>
-              <h2 className="tamil">{unit.titleTamil}</h2>
+              <h2 lang="ta" className="tamil">{unit.titleTamil}</h2>
               <p className={styles.en}>{unit.titleEnglish}</p>
               <p className={styles.blurb}>{unit.blurb}</p>
               <div className={styles.links}>

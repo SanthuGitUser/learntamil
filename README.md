@@ -41,6 +41,14 @@ Tests check the letter data and audio files, content ids, the phrase-audio manif
 - Works offline once installed (service worker; audio is cached as you play it)
 - Progress is saved in `localStorage` on your device
 
+## Analytics (optional)
+
+Page views can be counted with [GoatCounter](https://www.goatcounter.com), which uses no cookies and collects no personal data. Analytics is off unless configured:
+
+1. Create a free GoatCounter site, for example `learntamil`.
+2. In the GitHub repo, open Settings → Secrets and variables → Actions → Variables, and add `GOATCOUNTER_URL` = `https://learntamil.goatcounter.com/count`.
+3. Push to `main`. Visitors with Do Not Track switched on are not counted.
+
 ## Regenerating content
 
 - Letter audio: `pip install edge-tts`, then `npm run generate-audio -- --only vowels` (or `consonants`, `uyirmei`)
