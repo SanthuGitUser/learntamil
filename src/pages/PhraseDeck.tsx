@@ -22,6 +22,9 @@ export default function PhraseDeckPage() {
           <h1 className="tamil">{deck.titleTamil}</h1>
           <p>{deck.description}</p>
         </div>
+        <Link to={`/phrases/${deck.id}/quiz`} className={styles.quizLink}>
+          Take quiz
+        </Link>
       </header>
 
       {deck.groups.map((group) => (

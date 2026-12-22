@@ -14,6 +14,8 @@ import Dialogues from "./pages/Dialogues";
 import DialogueView from "./pages/DialogueView";
 import Pronunciation from "./pages/Pronunciation";
 import ColloquialPath from "./pages/ColloquialPath";
+import DeckQuiz from "./pages/DeckQuiz";
+import Review from "./pages/Review";
 
 export default function App() {
   return (
@@ -27,8 +29,11 @@ export default function App() {
         <Route path="grammar/:topicId" element={<GrammarTopic />} />
         <Route path="words" element={<Vocabulary />} />
         <Route path="words/:deckId" element={<VocabDeckPage />} />
+        <Route path="words/:deckId/quiz" element={<DeckQuiz kind="word" />} />
         <Route path="phrases" element={<Phrases />} />
         <Route path="phrases/:deckId" element={<PhraseDeckPage />} />
+        <Route path="phrases/:deckId/quiz" element={<DeckQuiz kind="phrase" />} />
+        <Route path="review" element={<Review />} />
         <Route path="dialogues" element={<Dialogues />} />
         <Route path="dialogues/:dialogueId" element={<DialogueView />} />
         <Route path="pronunciation" element={<Pronunciation />} />

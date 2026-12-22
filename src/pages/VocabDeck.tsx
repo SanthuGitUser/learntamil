@@ -22,6 +22,9 @@ export default function VocabDeckPage() {
           <h1 className="tamil">{deck.titleTamil}</h1>
           <p>{deck.description}</p>
         </div>
+        <Link to={`/words/${deck.id}/quiz`} className={styles.quizLink}>
+          Take quiz
+        </Link>
       </header>
 
       {deck.groups.map((group) => (

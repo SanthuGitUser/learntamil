@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { CONSONANTS, CURRICULUM, UYIRMEI, VOWELS } from "../data/tamilScript";
 import { COLLOQUIAL_PATH } from "../data/colloquialPath";
 import { countStudied, loadProgress } from "../utils/progress";
+import TodayPanel from "../components/TodayPanel";
 import styles from "./Home.module.css";
 
 export default function Home() {
@@ -33,6 +34,8 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      <TodayPanel />
 
       <section className={styles.path}>
         <h2>Learning path</h2>
@@ -127,7 +130,10 @@ export default function Home() {
             Tap any letter to hear it and see stroke order on the right (read + write).{" "}
             <Link to="/pronunciation">Pronunciation tips</Link> pair with the vowel lesson.
           </li>
-          <li>Letters you open are tracked locally on this device.</li>
+          <li>
+            Progress is saved on this device. Quiz answers schedule items for{" "}
+            <Link to="/review">spaced review</Link>; use Export to back up or move your progress.
+          </li>
           <li>
             The 216 chart follows the traditional row-per-consonant layout used in Tamil
             schools.
