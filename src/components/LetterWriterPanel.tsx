@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import type { Letter } from "../data/tamilScript";
 import { hasWriteGuideImage, writeGuideImageUrl } from "../utils/writeGuideImage";
+import TraceCanvas from "./TraceCanvas";
 import styles from "./LetterWriterPanel.module.css";
 
 type Props = {
@@ -51,6 +52,9 @@ export default function LetterWriterPanel({ letter }: Props) {
           <figcaption className={styles.caption}>Follow the arrows in order.</figcaption>
         </figure>
       ) : null}
+
+      <p className={styles.label}>Practice: trace it</p>
+      <TraceCanvas key={letter.id} glyph={letter.glyph} />
     </aside>
   );
 }
