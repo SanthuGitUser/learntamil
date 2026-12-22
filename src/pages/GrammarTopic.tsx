@@ -1,6 +1,7 @@
 import { Link, Navigate, useParams } from "react-router-dom";
 import { getGrammarTopic } from "../data/tamilGrammar";
 import { playTamilPhrase } from "../utils/speech";
+import { grammarExampleSpeech } from "../utils/phraseKey";
 import styles from "./GrammarTopic.module.css";
 
 export default function GrammarTopic() {
@@ -36,7 +37,7 @@ export default function GrammarTopic() {
                   <button
                     type="button"
                     className={styles.exampleBtn}
-                    onClick={() => playTamilPhrase(ex.tamil.replace(/ → .*/, ""))}
+                    onClick={() => playTamilPhrase(grammarExampleSpeech(ex.tamil))}
                     title="Hear Tamil"
                   >
                     <span className={`tamil ${styles.exTamil}`}>{ex.tamil}</span>

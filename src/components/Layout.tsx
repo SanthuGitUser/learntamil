@@ -1,7 +1,16 @@
+import { useEffect, useState } from "react";
 import { NavLink, Outlet } from "react-router-dom";
+import { AUDIO_UNAVAILABLE_EVENT } from "../utils/speech";
 import styles from "./Layout.module.css";
 
 export default function Layout() {
+  const [audioNotice, setAudioNotice] = useState(false);
+  useEffect(() => {
+    const show = () => setAudioNotice(true);
+    window.addEventListener(AUDIO_UNAVAILABLE_EVENT, show);
+    return () => window.removeEventListener(AUDIO_UNAVAILABLE_EVENT, show);
+  }, []);
+
   return (
     <div className={styles.shell}>
       <header className={styles.header}>
@@ -43,8 +52,23 @@ export default function Layout() {
           <NavLink to="/grammar" className={({ isActive }) => (isActive ? styles.active : "")}>
             Grammar
           </NavLink>
+          <NavLink to="/review" className={({ isActive }) => (isActive ? styles.active : "")}>
+            Review
+          </NavLink>
         </nav>
       </header>
+      {audioNotice && (
+        <div className={styles.notice} role="status">
+          <span>
+            This device has no Tamil voice, so this item can&apos;t be played. Letters, words and
+            phrases with recorded audio still work. Try Chrome or Edge, or install a Tamil voice in
+            your system settings.
+          </span>
+          <button type="button" onClick={() => setAudioNotice(false)} aria-label="Dismiss">
+            ×
+          </button>
+        </div>
+      )}
       <main className={styles.main}>
         <Outlet />
       </main>
